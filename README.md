@@ -2,6 +2,7 @@
 
 An end-to-end Data Analytics project analyzing **99,433 orders** (`R$13.59M` total revenue) from the Brazilian E-Commerce Public Dataset by Olist. Built using **T-SQL (SQL Server)** for data cleaning, star-schema modeling, and customer/SLA metric engineering, and **Power BI** for interactive executive reporting.
 
+[Download Power BI (.pbix) via Google Drive][https://drive.google.com/drive/folders/1v5H5ZyE8G3hHpdUoDpUPRZ3gVQ7JWzbA?usp=sharing]
 ---
 
 ## 1. Business Objectives
@@ -46,7 +47,7 @@ An end-to-end Data Analytics project analyzing **99,433 orders** (`R$13.59M` tot
 ## 4. Repository Structure
 ```text
 ├── sql/            # T-SQL scripts for Star Schema, RFM, Cohort, and SLA views
-├── powerbi/        # Power BI (.pbix) file and 3-page exported PDF report
+├── powerbi/        # 3-page exported PDF report
 ├── images/         # High-resolution dashboard screenshots
 └── README.md       # Project documentation and business findings
 ```
